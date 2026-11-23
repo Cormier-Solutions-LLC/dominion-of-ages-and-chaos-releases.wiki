@@ -5,7 +5,7 @@ A real-time strategy game in the spirit of the late-nineties classics, where gam
 <img src="images/screens/campaign-globe-v14.png" alt="The campaign globe" width="640">
 
 ## Get the game
-Download **Dominion Manager** from the [releases page](https://github.com/Cormier-Solutions-LLC/dominion-of-ages-and-chaos-releases/releases). It installs the game, keeps it up to date on the update channel you choose, and starts your **free four-hour trial**. When the trial ends, sign in at [access.cormierconsulting.io](https://access.cormierconsulting.io) to get your licence key. See [Dominion Manager](Dominion-Manager).
+Download **Dominion Manager** from the [releases page](https://github.com/Cormier-Solutions-LLC/dominion-of-ages-and-chaos-releases/releases). It installs the game, keeps it up to date on the update channel you choose, and registers your computer for a **free fifteen-day trial** when you sign in with your Cormier account at [access.cormierconsulting.io](https://access.cormierconsulting.io). See [Dominion Manager](Dominion-Manager).
 
 ## Learn to play
 | | |
